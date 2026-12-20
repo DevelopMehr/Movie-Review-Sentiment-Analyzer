@@ -1,6 +1,6 @@
 # 🎬 Movie Review Sentiment Analyzer
 
-A production-ready Natural Language Processing (NLP) web application that analyzes user-submitted movie reviews and instantly predicts whether they are **Positive** or **Negative** with a confidence score.
+The End to End Natural Language Processing (NLP) web application that analyzes user-submitted movie reviews and instantly predicts whether they are **Positive** or **Negative** with a confidence score.
 
 Built with Python, Scikit-learn, and Streamlit, and trained on the IMDB 50k Movie Reviews dataset.
 
